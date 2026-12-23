@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local university PDFs and generated vector database
+data/*
+!data/.gitkeep
+vector_db/*
+!vector_db/.gitkeep
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
